@@ -8,17 +8,16 @@ repositories {
 
 ext {
     junitVersion = '6.1.3'
-    junitPlatformVersion = '6.1.3'
 }
 
 dependencies {
-    testImplementation 'com.codeborne:selenide:7.19.2'
+    testImplementation 'com.codeborne:selenide:7.19.3'
 
     // JUnit 5
     testImplementation "org.junit.jupiter:junit-jupiter-api:$junitVersion"
     testRuntimeOnly "org.junit.jupiter:junit-jupiter-engine:$junitVersion"
-    testImplementation "org.junit.platform:junit-platform-engine:$junitPlatformVersion"
-    testImplementation "org.junit.platform:junit-platform-launcher:$junitPlatformVersion"
+    testImplementation "org.junit.platform:junit-platform-engine:$junitVersion"
+    testImplementation "org.junit.platform:junit-platform-launcher:$junitVersion"
 
     // Logging of 3-rd party libraries
     testImplementation group: 'org.slf4j', name: 'jul-to-slf4j', version:'2.0.20'
