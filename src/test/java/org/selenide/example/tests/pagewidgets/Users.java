@@ -6,7 +6,7 @@ import com.codeborne.selenide.SelenideElement;
 import static com.codeborne.selenide.Selenide.$$;
 
 public class Users {
-    public final ElementsCollection found = $$("#selenide-users .user:not(.hidden)");
+    public final ElementsCollection found = $$("#selenide-users .user-card:not([hidden])");
 
     public SelenideElement getResult(int index) {
         return found.get(index);
