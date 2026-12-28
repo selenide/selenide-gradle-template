@@ -11,7 +11,7 @@ ext {
 }
 
 dependencies {
-    testImplementation 'com.codeborne:selenide:7.19.3'
+    testImplementation 'com.codeborne:selenide:7.19.4'
 
     // JUnit 5
     testImplementation "org.junit.jupiter:junit-jupiter-api:$junitVersion"
